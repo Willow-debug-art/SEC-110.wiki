@@ -8,8 +8,4 @@ Step 3: Click the settings tab and go to features to make sure that the Wiki fea
 
 Step 4: Click on Wiki
 
-Step 5: 
-
-Step 6:
-
-Step 7:
+Step 5: Click the edit button and give a description of the purpose of the Tech Journal is.
