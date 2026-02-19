@@ -8,3 +8,6 @@ Pretexting: email or call with a story to get the victim to send them personal i
 Never hardcode password as it's easy to change
 
 gonna be using BASH the most for programing
+
+
+suo apt update && sudo upgrade -y update and upgrade
